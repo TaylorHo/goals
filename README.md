@@ -2,7 +2,7 @@
 
 A modern web application for managing long-term goals using the SMART methodology. Built with Svelte 5 and designed for desktop-first experience with mobile support.
 
-🌐 **Live Demo**: [https://goals.hotay.dev](https://goals.hotay.dev)
+🌐 **Live Demo**: [https://goals.hoffmann.io](https://goals.hoffmann.io)
 
 ## 🎯 Features
 
